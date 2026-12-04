@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dk8jrk86168"]
+
+[ext_resource type="FontFile" uid="uid://d4guu076ivwia" path="res://Assets/Fonts/Pixeled.ttf" id="1_ujnjh"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jnfkl"]
+font = ExtResource("1_ujnjh")
+font_size = 40
+outline_size = 2
+outline_color = Color(0, 0, 0, 1)
+
+[node name="ScoreCounter" type="Label" unique_id=59039753]
+offset_left = -27.0
+offset_top = -23.0
+offset_right = 28.0
+offset_bottom = 23.0
+text = "3"
+label_settings = SubResource("LabelSettings_jnfkl")
+horizontal_alignment = 1
+vertical_alignment = 1

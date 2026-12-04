@@ -1,0 +1,267 @@
+[gd_scene format=3 uid="uid://3y23wmjih6kd"]
+
+[ext_resource type="Script" uid="uid://dsxp64mwsve28" path="res://Scripts/win_screen.gd" id="1_douls"]
+[ext_resource type="Texture2D" uid="uid://bn2aqmjmphxw2" path="res://Assets/Textures/wINsCREEN.png" id="2_6qhgi"]
+[ext_resource type="Texture2D" uid="uid://derjncy7bfyc7" path="res://Assets/Textures/Winscreenbg.png" id="3_e2k12"]
+[ext_resource type="Texture2D" uid="uid://bnfythiixpuo7" path="res://Assets/Textures/MainMenuTitle.png" id="3_mbyi4"]
+[ext_resource type="Script" uid="uid://dkthf50jbgu7w" path="res://Scripts/MainMenuTitleScript.gd" id="4_auqbb"]
+[ext_resource type="Texture2D" uid="uid://cn0kng3hspb6p" path="res://Assets/Textures/PlayButton.png" id="5_c6q05"]
+[ext_resource type="Script" uid="uid://c1e4nksqag71h" path="res://Scripts/play_button.gd" id="6_3gwxl"]
+[ext_resource type="Texture2D" uid="uid://bwspo255l5k6r" path="res://Assets/Textures/REDLOSS.png" id="6_auqbb"]
+[ext_resource type="Texture2D" uid="uid://d13qu8fcdjppv" path="res://Assets/Textures/BLUELOSS.png" id="7_auqbb"]
+[ext_resource type="Texture2D" uid="uid://6qf83sfcwaqt" path="res://Assets/Textures/RedWin.png" id="8_jhli6"]
+[ext_resource type="Texture2D" uid="uid://ca2rqftet12mv" path="res://Assets/Textures/AGAIN.png" id="8_mbyi4"]
+[ext_resource type="Texture2D" uid="uid://crw0m6j1f8esf" path="res://Assets/Textures/BlueWin.png" id="9_e2k12"]
+[ext_resource type="FontFile" uid="uid://d4guu076ivwia" path="res://Assets/Fonts/Pixeled.ttf" id="10_c6q05"]
+[ext_resource type="Texture2D" uid="uid://mp5smxmsfdea" path="res://Assets/Textures/BG for setting.png" id="11_phanr"]
+[ext_resource type="Texture2D" uid="uid://c6vvjo43qlosp" path="res://Assets/Textures/round3.png" id="13_d17rv"]
+[ext_resource type="Script" uid="uid://dwnf8evkq12ed" path="res://Scripts/rounds_buttons.gd" id="14_d17rv"]
+[ext_resource type="Texture2D" uid="uid://q6xe41wss6kj" path="res://Assets/Textures/round5.png" id="15_0imix"]
+[ext_resource type="Texture2D" uid="uid://bga1kj2ahuhc1" path="res://Assets/Textures/round7.png" id="16_jhli6"]
+[ext_resource type="Texture2D" uid="uid://d2ewmf8vy50h6" path="res://Assets/Textures/Back button.png" id="17_d17rv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jhli6"]
+font = ExtResource("10_c6q05")
+font_size = 60
+font_color = Color(0.972549, 0.12156863, 0, 1)
+outline_size = 30
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_u6is8"]
+font = ExtResource("10_c6q05")
+font_size = 60
+font_color = Color(0.972549, 0.12156863, 0, 1)
+outline_size = 30
+outline_color = Color(0.00020182822, 0.00020182822, 0.00020182822, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e2k12"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lo0jo"]
+font = ExtResource("10_c6q05")
+font_size = 30
+font_color = Color(0.972549, 0.12156863, 0, 1)
+outline_size = 15
+outline_color = Color(0.078431375, 0.078431375, 0.078431375, 0.6666667)
+
+[node name="WinScreen" type="Node" unique_id=692026607]
+script = ExtResource("1_douls")
+
+[node name="BackgroundImage" type="TextureRect" parent="." unique_id=1895215586]
+texture_filter = 1
+offset_left = -522.0
+offset_top = -278.0
+offset_right = 502.0
+offset_bottom = 318.0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(2.5, 2.5)
+texture = ExtResource("2_6qhgi")
+
+[node name="BackgroundImage2" type="TextureRect" parent="." unique_id=664396204]
+texture_filter = 1
+offset_left = -628.0
+offset_top = -472.0
+offset_right = 742.0
+offset_bottom = 922.0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(2.5, 2.5)
+texture = ExtResource("3_e2k12")
+
+[node name="MainMenuTitle" type="TextureRect" parent="." unique_id=1783269055]
+offset_left = -284.0
+offset_top = -292.0
+offset_right = 255.0
+offset_bottom = -128.0
+offset_transform_enabled = true
+texture = ExtResource("3_mbyi4")
+script = ExtResource("4_auqbb")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1681614799]
+
+[node name="PlayButton" type="Button" parent="." unique_id=2061319601]
+texture_filter = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -640.0
+offset_top = -437.0
+offset_right = -512.0
+offset_bottom = -369.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.3, 1.3)
+icon = ExtResource("5_c6q05")
+flat = true
+script = ExtResource("6_3gwxl")
+
+[node name="RedLoss" type="TextureRect" parent="." unique_id=177804586]
+texture_filter = 1
+offset_left = 274.0
+offset_top = -49.999996
+offset_right = 374.0
+offset_bottom = 50.000004
+rotation = 0.13264503
+scale = Vector2(4, 4)
+texture = ExtResource("6_auqbb")
+
+[node name="RedWin" type="TextureRect" parent="." unique_id=1646234931]
+offset_left = 281.99997
+offset_top = -106.0
+offset_right = 381.99997
+offset_bottom = -6.0
+rotation = 0.13264503
+scale = Vector2(4, 4)
+texture = ExtResource("8_jhli6")
+
+[node name="BlueWin" type="TextureRect" parent="." unique_id=1211946025]
+offset_left = -698.0
+offset_top = -25.0
+offset_right = -598.0
+offset_bottom = 75.0
+rotation = -0.26529005
+scale = Vector2(4, 4)
+texture = ExtResource("9_e2k12")
+
+[node name="BlueLoss" type="TextureRect" parent="." unique_id=1766686453]
+texture_filter = 1
+offset_left = -694.0
+offset_top = 27.0
+offset_right = -594.0
+offset_bottom = 127.0
+rotation = -0.26529005
+scale = Vector2(4, 4)
+texture = ExtResource("7_auqbb")
+
+[node name="PlayButton2" type="Button" parent="." unique_id=2142369661]
+texture_filter = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -640.0
+offset_top = -369.0
+offset_right = -512.0
+offset_bottom = -301.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.8, 0.8)
+icon = ExtResource("8_mbyi4")
+flat = true
+script = ExtResource("6_3gwxl")
+
+[node name="Winner_name" type="Label" parent="." unique_id=1364296884]
+texture_filter = 1
+offset_left = -624.0
+offset_top = 155.0
+offset_right = 630.0
+offset_bottom = 323.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -150)
+text = "PLAYER 1 WON!"
+label_settings = SubResource("LabelSettings_jhli6")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WIN_score" type="Label" parent="." unique_id=632196306]
+texture_filter = 1
+offset_left = -625.0
+offset_top = 263.0
+offset_right = 627.0
+offset_bottom = 431.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -150)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "0 - 0"
+label_settings = SubResource("LabelSettings_u6is8")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingMenu" type="PanelContainer" parent="." unique_id=1668212938]
+visible = false
+texture_filter = 1
+offset_left = -435.0
+offset_top = -229.0
+offset_right = 436.0
+offset_bottom = 249.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_e2k12")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="SettingMenu" unique_id=107685932]
+layout_mode = 2
+texture = ExtResource("11_phanr")
+region_rect = Rect2(0, 0, 681.7838, 333.17133)
+
+[node name="HBoxContainer2" type="VBoxContainer" parent="SettingMenu" unique_id=1672423355]
+layout_mode = 2
+
+[node name="seperator" type="Control" parent="SettingMenu/HBoxContainer2" unique_id=1608693683]
+custom_minimum_size = Vector2(10, 40)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SettingMenu/HBoxContainer2" unique_id=1241341487]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="separator" type="Control" parent="SettingMenu/HBoxContainer2/HBoxContainer" unique_id=591052368]
+custom_minimum_size = Vector2(15, 10)
+layout_mode = 2
+
+[node name="RoundMenuTitle" type="Label" parent="SettingMenu/HBoxContainer2/HBoxContainer" unique_id=539320561]
+texture_filter = 1
+layout_mode = 2
+text = "SELECT NUMBER OF ROUNDS"
+label_settings = SubResource("LabelSettings_lo0jo")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Separator" type="Control" parent="SettingMenu/HBoxContainer2/HBoxContainer" unique_id=681090423]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+
+[node name="3Rounds" type="Button" parent="SettingMenu/HBoxContainer2" unique_id=1090781219]
+layout_mode = 2
+size_flags_horizontal = 4
+icon = ExtResource("13_d17rv")
+flat = true
+script = ExtResource("14_d17rv")
+
+[node name="5Rounds" type="Button" parent="SettingMenu/HBoxContainer2" unique_id=704417815]
+layout_mode = 2
+size_flags_horizontal = 4
+icon = ExtResource("15_0imix")
+flat = true
+script = ExtResource("14_d17rv")
+
+[node name="7Rounds" type="Button" parent="SettingMenu/HBoxContainer2" unique_id=1641419361]
+layout_mode = 2
+size_flags_horizontal = 4
+icon = ExtResource("16_jhli6")
+flat = true
+script = ExtResource("14_d17rv")
+
+[node name="Separator" type="Control" parent="SettingMenu/HBoxContainer2" unique_id=848864309]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="Back" type="Button" parent="SettingMenu/HBoxContainer2" unique_id=1020415450]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/icon_max_width = 120
+icon = ExtResource("17_d17rv")
+flat = true
+script = ExtResource("14_d17rv")
+
+[connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="PlayButton2" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="SettingMenu/HBoxContainer2/3Rounds" to="." method="_on_rounds3_pressed"]
+[connection signal="pressed" from="SettingMenu/HBoxContainer2/5Rounds" to="." method="_on_rounds5_pressed"]
+[connection signal="pressed" from="SettingMenu/HBoxContainer2/7Rounds" to="." method="_on_rounds7_pressed"]
+[connection signal="pressed" from="SettingMenu/HBoxContainer2/Back" to="." method="_on_back_pressed"]

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bae8bxhiwqbuq"]
+
+[ext_resource type="PackedScene" uid="uid://dtjwxslxi351" path="res://Scenes/GameWorld.tscn" id="1_a5hps"]
+
+[node name="Root" type="Node2D" unique_id=40294415]
+
+[node name="GameWorld" parent="." unique_id=294181811 instance=ExtResource("1_a5hps")]
